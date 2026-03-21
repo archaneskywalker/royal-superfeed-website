@@ -21,31 +21,30 @@ claude --resume b1ec2486-f89e-4f77-9f05-db57bda9a30a
 
 4. ✅ Git repository initialized and initial commit created
 
+5. ✅ Created 3D Farm Tour page (`/farm-tour`) with Three.js:
+   - Scroll-driven camera animation through chicken coop
+   - 6 phases with HUD captions
+   - Animated conveyor belt with eggs
+   - Hens, ventilation fans, dust particles
+   - Custom cursor and immersive UI
+   - Product showcase section at the end
+   - Added "Tur 3D" link to navigation
+   - Added 3D tour CTA section in /farm page
+
 ---
 
 ## Next Steps: Deploy to Vercel
 
-### Option 1: GitHub CLI (Recommended)
-```bash
-gh auth login
-gh repo create royal-superfeed-website --public --push --source=.
-```
-
-### Option 2: Manual GitHub + Push
-1. Create repo at https://github.com/new
-2. Name: `royal-superfeed-website`
-3. Run:
-```bash
-git remote add origin https://github.com/<your-username>/royal-superfeed-website.git
-git push -u origin main
-```
-
-### Then Deploy to Vercel:
+### Deploy to Vercel:
 1. Go to https://vercel.com
 2. Login with GitHub
-3. Import the `royal-superfeed-website` repository
-4. Click Deploy
-5. Get your live URL (e.g., `royal-superfeed.vercel.app`)
+3. Click **"Add New Project"**
+4. Import `royal-superfeed-website` repository
+5. Click **"Deploy"**
+6. Wait for build to complete (~2-3 minutes)
+7. Get your live URL (e.g., `royal-superfeed.vercel.app`)
+
+The 3D Farm Tour is accessible at `/farm-tour` route.
 
 ---
 
