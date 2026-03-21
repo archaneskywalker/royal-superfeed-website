@@ -1,4 +1,5 @@
 # Session Notes - Royal Superfeed Website
+claude --resume b1ec2486-f89e-4f77-9f05-db57bda9a30a
 
 ## Last Updated: 2026-03-19
 

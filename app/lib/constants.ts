@@ -227,6 +227,7 @@ export const NAVIGATION = [
   { name: "Tentang Kami", href: "/about" },
   { name: "Produk", href: "/products" },
   { name: "Peternakan", href: "/farm" },
+  { name: "Tur 3D", href: "/farm-tour" },
   { name: "Kualitas", href: "/quality" },
   { name: "Kontak", href: "/contact" },
 ];

@@ -2,7 +2,7 @@ import Image from "next/image";
 import SectionHeader from "@/sections/SectionHeader";
 import CTASection from "@/sections/CTASection";
 import { FARM_OPERATIONS, BUSINESS_UNITS } from "@/lib/constants";
-import { Egg, TrendingUp, Shield, Heart, Thermometer, Users, Leaf, Droplet, Sun } from "lucide-react";
+import { Egg, TrendingUp, Shield, Heart, Thermometer, Users, Leaf, Droplet, Sun, Play } from "lucide-react";
 
 export const metadata = {
   title: "Peternakan Ayam Petelur - Royal Superfeed",
@@ -331,6 +331,35 @@ export default function Farm() {
               </p>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* 3D Tour CTA */}
+      <section className="py-24 bg-gradient-to-br from-[#0c0d08] via-[#1a1710] to-[#0c0d08] relative overflow-hidden">
+        <div className="absolute inset-0 opacity-20">
+          <div className="absolute top-20 left-20 w-96 h-96 bg-[#d4a847]/30 rounded-full blur-3xl" />
+          <div className="absolute bottom-20 right-20 w-80 h-80 bg-[#4a8c42]/20 rounded-full blur-3xl" />
+        </div>
+
+        <div className="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <div className="inline-flex items-center gap-2 px-5 py-2 bg-[#d4a847]/20 rounded-full text-[#d4a847] text-sm font-bold mb-6 border border-[#d4a847]/30">
+            <Play className="w-4 h-4" />
+            <span>Interactive 3D Experience</span>
+          </div>
+          <h2 className="text-4xl sm:text-5xl font-black text-white mb-6 leading-tight">
+            Tur Virtual 3D Kandang
+          </h2>
+          <p className="text-xl text-white/70 max-w-2xl mx-auto mb-10 leading-relaxed">
+            Jelajahi fasilitas kandang kami secara interaktif dengan teknologi 3D.
+            Lihat langsung bagaimana telur diproduksi dan dikumpulkan secara otomatis.
+          </p>
+          <a
+            href="/farm-tour"
+            className="inline-flex items-center gap-3 px-8 py-5 bg-gradient-to-r from-[#d4a847] to-[#4a8c42] hover:from-[#c49837] hover:to-[#3a7c32] text-white rounded-full font-bold text-lg transition-all transform hover:scale-105 shadow-xl shadow-[#4a8c42]/30"
+          >
+            <Play className="w-5 h-5" />
+            Mulai Tur 3D
+          </a>
         </div>
       </section>
 
